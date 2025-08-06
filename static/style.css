@@ -1,0 +1,137 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  background: white;
+  max-width: 700px;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 30px 40px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c3e50;
+}
+textarea#texto {
+  width: 100%;
+  min-height: 300px; /* Aumentado de 180px a 300px */
+  font-size: 1rem;
+  padding: 15px 18px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+input[type="file"] {
+  width: 100%;
+  font-size: 1rem;
+  padding: 8px 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+textarea#texto {
+  width: 100%;
+  min-height: 180px;
+  font-size: 1rem;
+  padding: 12px 15px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+textarea#texto:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  margin: 10px 5px 20px 0;
+  border-radius: 7px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+button:disabled {
+  background-color: #a5c6eb;
+  cursor: not-allowed;
+}
+
+#resultado {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 45px 20px;
+  border: 1px solid #ddd;
+  max-height: 220px;
+  overflow-y: auto;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.correcta {
+  color: green;
+  font-weight: 600;
+}
+
+.omitida {
+  color: red;
+  font-weight: 600;
+}
+
+.agregada {
+  color: blue;
+  font-weight: 600;
+}
+
+#mensaje {
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 15px;
+  min-height: 22px;
+  text-align: center;
+}
+
+input[type="file"] {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  padding: 5px;
+  cursor: pointer;
+}
+
+audio {
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 8px;
+  outline: none;
+}
